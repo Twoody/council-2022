@@ -1,12 +1,8 @@
 import { createApp } from "vue"
 import App from "./App.vue"
 
-import { createHead } from "@vueuse/head"
-
 import router from "./router"
 import store from "./store/store.js"
-import { installSchemaOrg } from "@vueuse/schema-org-vite/vite"
-import { URLS } from "constants/urls.js"
 
 // Fontawesome
 import { faBan } from "@fortawesome/free-solid-svg-icons"
@@ -38,22 +34,12 @@ library.add(faGoogle)
 library.add(faSpinner)
 library.add(faStar)
 
-// Prep the head
-const head = createHead()
-
 // Prep the app
 const app = createApp(App)
 app.use(store)
 app.use(router)
-app.use(head)
 
 app.component("font-awesome-icon", FontAwesomeIcon)
-installSchemaOrg({
-	app,
-	router, 
-}, {
-	canonicalHost: URLS.CANONICAL_HOST,
-})
 
 // Mount the app
 app.mount("#app")

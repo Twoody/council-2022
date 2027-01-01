@@ -18,6 +18,34 @@
       name='description'
       content='Tanner Woody: City Council Candidate. Information for residents of West Linn, Oregon. About Tanner Woody and about his platform.'
     >
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@id": "https://woodyforcouncil.com/#identity",
+            "@type": "Organization",
+            "name": "Tanner Woody",
+            "url": "https://woodyforcouncil.com",
+            "logo": "https://woodyforcouncil.com/assets/imgs/council-ice-cream.jpg",
+            "sameAs": [
+              "https://github.com/twoody",
+              "https://www.linkedin.com/in/tannerwoody/",
+              "https://www.strava.com/athletes/9502204",
+              "https://www.facebook.com/tanner.woody.9/",
+              "https://www.instagram.com/candidate_tanner_woody"
+            ]
+          },
+          {
+            "@id": "https://woodyforcouncil.com/#website",
+            "@type": "WebSite",
+            "name": "Vote Tanner Woody",
+            "url": "https://woodyforcouncil.com",
+            "publisher": { "@id": "https://woodyforcouncil.com/#identity" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>

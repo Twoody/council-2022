@@ -1,16 +1,5 @@
 <template>
 	<div id="app">
-		<!-- @todo Select Identity: https://vue-schema-org.netlify.app/guide/guides/identity -->
-		<SchemaOrgOrganization
-			name="Tanner Woody"
-			logo="/assets/imgs/council-ice-cream.png"
-			:same-as="schemaSameAs"
-		/>
-
-		<SchemaOrgWebSite name="Vote Tanner Woody" />
-
-		<SchemaOrgWebPage />
-
 		<NavBar id="nav-wrapper" />
 
 		<AppSection
@@ -111,9 +100,6 @@
 <script>
 import { getAnalytics, logEvent } from "firebase/analytics"
 import { initializeApp } from "firebase/app"
-import {SchemaOrgOrganization,
-	SchemaOrgWebPage,
-	SchemaOrgWebSite} from "@vueuse/schema-org/dist/runtime-simple/components/nodes.mjs"
 import {URLS} from "constants/urls.js"
 
 import AppSection from "components/common/AppSection"
@@ -131,9 +117,6 @@ export default {
 		DialogModal,
 		MyButton,
 		NavBar,
-		SchemaOrgOrganization,
-		SchemaOrgWebPage,
-		SchemaOrgWebSite,
 	},
 	data: function()
 	{
@@ -143,13 +126,6 @@ export default {
 			instagram: URLS.SOCIALS.INSTAGRAM,
 			isModalOpen: false,
 			isNavCollapsed: true,
-			schemaSameAs: [
-				URLS.SOCIALS.GITHUB,
-				URLS.SOCIALS.LINKEDIN,
-				URLS.SOCIALS.STRAVA,
-				URLS.SOCIALS.FACEBOOK,
-				URLS.SOCIALS.INSTAGRAM,
-			],
 		}
 	},
 	watch:

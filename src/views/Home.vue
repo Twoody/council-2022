@@ -181,7 +181,7 @@ export default {
 		}
 	}
 	.hero {
-		background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0)), url("https://firebasestorage.googleapis.com/v0/b/council-95b50.appspot.com/o/banner.png?alt=media&token=72193d8d-4eca-4739-9c04-b7b852100ca7");
+		background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0)), url("/assets/imgs/banner.png");
 		background-position: center center;
 		background-repeat: no-repeat;
 		background-size: contain;
@@ -201,12 +201,12 @@ export default {
 		}
 	}
 	.hero-2 {
-		background-image: url("https://firebasestorage.googleapis.com/v0/b/council-95b50.appspot.com/o/council-ice-cream.jpg?alt=media&token=e3be91be-d0fd-44e4-a69a-4448b5781e7a");
+		background-image: url("/assets/imgs/council-ice-cream.jpg");
 		background-size: contain;
 		margin-top: 21px;
 	}
 	.hero-3 {
-		background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, .6)), url("https://firebasestorage.googleapis.com/v0/b/council-95b50.appspot.com/o/tanner-woody-and-betsy.jpg?alt=media&token=ae6a4ee8-3f4f-45c6-8d8c-a1e989c31ee4");
+		background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, .6)), url("/assets/imgs/tanner-woody-and-betsy.jpg");
 		background-size: cover;
 		color: @color-pastel-blue;
 		font-size: 17px;
