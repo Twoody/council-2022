@@ -1,151 +1,122 @@
 <template>
 	<div class="about-wrapper">
+		<SideMenu :contents="CONTENTS_ABOUT" />
 		<div class="content-section even-section">
 			<h1>About Tanner Woody</h1>
 		</div>
-		<div class="content-section odd-section">
-			<h2>Endorsements</h2>
-			<div class="flex-box">
-				<ul>
-					<li>
-						<a
-							class="linked"
-							:href="URLS.WEST_LINN.RORY"
-							target="_blank"
-						>
-							City Councilor Rory Bialostosky
-						</a>
-					</li>
-					<li>
-						<a
-							class="linked"
-							:href="URLS.ENDORSERS.THOMAS_FRANK"
-							target="_blank"
-						>
-							Former City Councilor Thomas A. Frank 
-						</a>
-					</li>
-					<li>
-						<a
-							class="linked"
-							:href="URLS.WEST_LINN.BOLTON"
-							target="_blank"
-						>
-							Bolton NA Vice President - Erich Kunrath
-						</a>
-					</li>
-					<li>
-						<a
-							class="linked"
-							:href="URLS.WEST_LINN.BOLTON"
-							target="_blank"
-						>
-							Bolton Treasurer - Walt Swan
-						</a>
-					</li>
-					<li>
-						<a
-							class="linked"
-							:href="URLS.ENDORSERS.ALMA_COSTON"
-							target="_blank"
-						>
-							Friends of Maddax Member - Alma Coston
-						</a>
-					</li>
-					<li>
-						<a
-							class="linked"
-							:href="URLS.ENDORSERS.DEAN_SUHR"
-							target="_blank"
-						>
-							Vote Before Tolls + No Tolls Army + MLD Foundation -
-							Founder + President -
-							Dean Suhr
-						</a>
-					</li>
-					<li>
-						Concerned Citizens:
-						<ul>
+
+		<section id="endorsements">
+			<div class="content-section odd-section">
+				<h2>Endorsements</h2>
+				<Endorsements />
+			</div>
+		</section>
+		<section id="credentials">
+			<div class="content-section even-section">
+				<h2>Credentials</h2>
+				<div class="flex-box">
+					<ul>
+						<li>West Linn Tax Increment Finance (TIF) Committee Advisor</li>
+						<li>Bolton Neighborhood Association (BNA) Member</li>
+						<li>SOLVE Member</li>
+						<li>BA Computer Science</li>
+						<li>BS Mathematics</li>
+						<li>University of Iowa Residential Halls President</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+		<section id="engineer">
+			<div class="content-section odd-section">
+				<h2>The Site</h2>
+				<div class="flex-box">
+					<p class="flex-item">
+						This site is put together by, Tanner Woody, himself.
+						This site would not be possible without the support of Tanner's spouse,
+						Betsy Spencer.
+					</p>
+					<p class="flex-item">
+						Tanner wrote this site using Vue, firebase, jest, vuex, and other technologies.
+					</p>
+				</div>
+			</div>
+		</section>
+		<section id="family">
+			<div class="content-section even-section hero" title="Tanner Woody at Wedding">
+				<h2>Family</h2>
+				<div class="flex-box">
+					<p class="flex-item">
+						Betsy and Tanner met in Iowa, married in New York,
+						and live in West Linn, in the Bolton neighborhood.
+						In Bolton, they are growing their bio and foster family.
+					</p>
+					<p class="flex-item">
+						They have three pets:
+						<ol>
 							<li>
-								Willie Hughey
+								Bro'Dee
 							</li>
 							<li>
-								Bill Gilbert
+								Ruby
 							</li>
-						</ul>
-					</li>
-				</ul>
+							<li>
+								Kouldbie
+							</li>
+						</ol>
+					</p>
+				</div>
 			</div>
-		</div>
-		<div class="content-section even-section">
-			<h2>Credentials</h2>
-			<div class="flex-box">
-				<ul>
-					<li>West Linn Tax Increment Finance (TIF) Committee Advisor</li>
-					<li>Bolton Neighborhood Association (BNA) Member</li>
-					<li>SOLVE Member</li>
-					<li>BA Computer Science</li>
-					<li>BS Mathematics</li>
-					<li>University of Iowa Residential Halls President</li>
-				</ul>
+		</section>
+		<section id="dogs">
+			<div class="content-section odd-section hero hero-2" title="Running Mates">
+				<h2>Dogs</h2>
+				<div class="flex-box">
+					<p class="flex-item">
+						Meet Tanner Woody's "running mates": Ruby and Bro'Dee.
+					</p>
+					<p class="flex-item">
+						These two are rescues from Texas and Iowa, respectively.
+					</p>
+				</div>
 			</div>
-		</div>
-		<div class="content-section odd-section">
-			<h2>The Site</h2>
-			<div class="flex-box">
-				<p class="flex-item">
-					This site is put together by, Tanner Woody, himself.
-					This site would not be possible without the support of Tanner's spouse,
-					Betsy Spencer.
-				</p>
-				<p class="flex-item">
-					Tanner wrote this site using Vue, firebase, jest, vuex, and other technologies.
-				</p>
+		</section>
+		<section id="cat">
+			<div class="content-section even-section hero hero-3" title="Cat Portrait">
+				<h2>Cat</h2>
+				<div class="flex-box">
+					<p class="flex-item">
+						Kouldbie has been saved in multiple ways.
+					</p>
+					<p class="flex-item">
+						She was first saved by
+						Betsy when she was a lost kitten in the Dominican Republic.
+						She was then saved when she was hit by a rock and lost her eye.
+						Finally, she was saved by a one-way ticket to the USA from the 
+						Dominican Republic.
+					</p>
+				</div>
 			</div>
-		</div>
-		<div class="content-section even-section hero">
-			<h2>Family</h2>
-			<div class="flex-box">
-				<p class="flex-item">
-					Betsy and Tanner met in Iowa, married in New York,
-					and live in West Linn, in the Bolton neighborhood.
-					In Bolton, they are growing their bio and foster family.
-				</p>
-				<p class="flex-item">
-					They have three pets:
-					<ol>
-						<li>
-							Bro'Dee
-						</li>
-						<li>
-							Ruby
-						</li>
-						<li>
-							Kouldbie
-						</li>
-					</ol>
-				</p>
-			</div>
-		</div>
-		<div class="content-section odd-section hero hero-2">
-			<h2>Dogs</h2>
-		</div>
-		<div class="content-section even-section hero hero-3">
-			<h2>Cat</h2>
-		</div>
+		</section>
 	</div>
 </template>
 
 <script>
+import {CONTENTS_ABOUT} from "constants/contents.js"
 import {URLS} from "constants/urls.js"
+import Endorsements from "components/anchors/endorsements/Endorsements"
+import SideMenu from "components/menus/SideMenu"
 
 export default {
 	name: "About",
 	components:
-	{},
+	{
+		Endorsements,
+		SideMenu,
+	},
 	data () 
 	{
 		return {
+			CONTENTS_ABOUT: CONTENTS_ABOUT,
 			URLS: URLS,
 		}
 	},
@@ -163,10 +134,6 @@ export default {
 	flex-direction: column;
 	width: 100%;
 
-	.linked {
-		color: @myblack;
-		font-weight: 900;
-	}
 	.content-section {
 		align-items: center;
 		align-content: center;
@@ -178,6 +145,13 @@ export default {
 		padding-top: 20px;
 		width: 100%;
 
+		&.toc {
+			h2 {
+				margin: 0;
+			}
+			padding-top: 0px;
+			padding-bottom: 0px;
+		}
 		.flex-box {
 			margin-left: 17px;
 			margin-right: 17px;
@@ -187,7 +161,7 @@ export default {
 			padding-bottom: 20px;
 		}
 		&.hero {
-			background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, .6)), url("https://firebasestorage.googleapis.com/v0/b/council-95b50.appspot.com/o/tanner-woody-dog-wedding.jpg?alt=media&token=3c30ad68-489f-491d-9bc0-0d8de1b4d06c");
+			background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, .6)), url("/assets/imgs/tanner-woody-dog-wedding.jpg");
 			background-position: center center;
 			background-repeat: no-repeat;
 			background-size: cover;
@@ -205,10 +179,10 @@ export default {
 			}
 		}
 		&.hero-2 {
-			background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0)), url("https://firebasestorage.googleapis.com/v0/b/council-95b50.appspot.com/o/tanner-woody-dogs.jpg?alt=media&token=42d00ac1-3511-4996-b9b3-43304b62149e");
+			background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url("/assets/imgs/tanner-woody-dogs.jpg");
 		}
 		&.hero-3 {
-			background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0)), url("https://firebasestorage.googleapis.com/v0/b/council-95b50.appspot.com/o/tanner-woody-cat.jpg?alt=media&token=8f26f2ba-c511-4908-a204-e01012b24b28");
+			background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url("/assets/imgs/tanner-woody-cat.jpg");
 		}
 	}
 	h1 {
@@ -219,6 +193,8 @@ export default {
 		text-transform: uppercase;
 		width: 100%;
 	}
-
+	ol {
+		text-align: left;
+	}
 }
 </style>

@@ -1,6 +1,5 @@
 import {resolve} from "path";
 import {defineConfig} from "vite";
-import { SchemaOrg } from '@vueuse/schema-org-vite'
 import { URL, fileURLToPath } from 'node:url'
 
 import vue from "@vitejs/plugin-vue";
@@ -8,15 +7,6 @@ import vue from "@vitejs/plugin-vue";
 export default defineConfig({
 	plugins: [
 		vue(),
-		//antd introduces configuration on demand
-		SchemaOrg({
-			// Note: mocking is disable as it's expiremental
-			mock: false,
-			// use simple types
-			full: false,
-			// write type alias to tsconfig.json
-			dts: false,
-		 }),
 	],
 	resolve: {
 	//Path alias configuration
@@ -42,7 +32,6 @@ export default defineConfig({
 	// Mandatory pre-built plugin package
 	optimizeDeps: {
 		include: [
-			'vue-cal/dist/vuecal.common.js',
 		],
 	},
 	css: {
@@ -74,5 +63,8 @@ export default defineConfig({
 				rewrite: (path) => path.replace(/^\/api/, "")
 			}
 		}
+	},
+	define: {
+		'__APP_VERSION__': JSON.stringify(process.env.npm_package_version),
 	}
 });

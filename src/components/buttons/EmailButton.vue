@@ -1,12 +1,14 @@
 <template>
-	<MyButton class="email-button">
+	<MyButton
+		class="email-button"
+		pill
+		tabindex="-1"
+	>
 		<a
-			class="linked"
 			:href="mailto"
 			target="_blank"
 		>
-			<!-- TODO svg -->
-			<span>Email</span>
+			<slot/>
 		</a>
 	</MyButton>
 </template>
@@ -35,7 +37,6 @@ export default {
 	computed:
 	{
 		/**
-		 * @todo pull make email a prop
 		 * @returns {string} An email link disguised as a button
 		 */
 		mailto ()
@@ -49,17 +50,17 @@ export default {
 <style scoped lang="less">
 @import "../../../assets/styles/styles";
 .email-button {
+	a {
+		font-weight: bold;
+		color: @color-third-font;
+	}
+
 	min-height: 32px;
 	margin-left: 10px;
 	margin-right: 10px;
 	max-width: 200px;
 	min-width: 100px;
 	width: auto;
-
-	span {
-		color: @myblack;
-	}
 }
-
 </style>
 
